@@ -54,6 +54,8 @@
 5. When the app opens, grant the requested permissions (Contacts, SMS, Storage, Notifications, Accessibility & Overlay for the floating bubble).
 6. *(Optional)* Enter your **Gemini API Key** in the **API Keys** or **Compose** tab to unlock full autonomous agentic capabilities.
 
+**Note on sideloading:** The APK is not distributed via the Play Store, so installing it directly on a device may show a Play Store warning bubble ("Google Play Protect" / app not recognized). This is expected for unsigned or locally built apps — tap "Install anyway" / "More details" → "Install anyway" to proceed, then grant the requested permissions when the app opens.
+
 ---
 
 ## Submission Notes
