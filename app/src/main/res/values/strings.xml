@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Personal Assistant</string>
+    <string name="accessibility_service_desc">Allows your Personal Assistant to tap buttons, scroll, and navigate inside apps when you ask it to perform cross-app tasks.</string>
+</resources>

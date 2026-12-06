@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Left facet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,9 L11,36 L17.5,36 L24,22 Z" />
+
+    <!-- Right facet -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,9 L37,36 L30.5,36 L24,22 Z" />
+
+    <!-- Gold prism beam -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M17.5,27.5 L30.5,27.5 L28.5,31 L19.5,31 Z" />
+</vector>
