@@ -3,3 +3,14 @@ app/build/
 build/
 .idea/
 *.iml
+
+# Build artifacts & release signing key (do not publish private key)
+*.apk
+*.idsig
+*.zip
+*.jks
+release-key.jks
+android_personal_assistant.zip
+app-aligned.apk
+app-release-signed.apk
+app-release-signed.apk.idsig
